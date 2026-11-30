@@ -4,7 +4,7 @@ A bit about me:
 
 - Software Engineering @ University of Waterloo
 - I enjoy making games on the side
-- Drummer, football enthusiast (⚽), and chess player aiming for Candidate Master (CM) one day
+- I love drumming, football (⚽), and chess (Candidate Master someday 🙏)
 
 <p align="left">
   <img height="150" src="https://media2.giphy.com/media/v1.Y2lkPTc5MGI3NjExNGlvb2k1bWUzcHFrMzg5Z20wMWo2Ymp6MjB1c2U1dTRpcTB5Mjk1YiZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/JqmupuTVZYaQX5s094/giphy.gif" />
